@@ -1,0 +1,815 @@
+// Samae localization
+"%d files" = "%d files";
+"A toolbox for your iPhone" = "A toolbox for your iPhone";
+"About" = "About";
+"Access" = "Access";
+"Access uses the hotd0g sandbox escape: it forges a FileProvider bookmark that siriactionsd resolves, which issues a sandbox extension for the Wallet, preference and tone files. No App Group, no pairing file, no jailbreak." = "Access uses the hotd0g sandbox escape: it forges a FileProvider bookmark that siriactionsd resolves, which issues a sandbox extension for the Wallet, preference and tone files. No App Group, no pairing file, no jailbreak.";
+"After writing, swipe up to force-quit Wallet and reopen it, or the cached artwork will not refresh. The original is backed up automatically." = "After writing, swipe up to force-quit Wallet and reopen it, or the cached artwork will not refresh. The original is backed up automatically.";
+"Apple Card and Apple Cash render in real time with Metal and have no static artwork, so a replacement will not show." = "Apple Card and Apple Cash render in real time with Metal and have no static artwork, so a replacement will not show.";
+"Apply" = "Apply";
+"Applying changes…" = "Applying changes…";
+"Backup" = "Backup";
+"Backups" = "Backups";
+"Before you start" = "Before you start";
+"Call Recording Tones" = "Call Recording Tones";
+"Cancel" = "Cancel";
+"Cards" = "Cards";
+"Changes written. Restart the device (or respring) to apply." = "Changes written. Restart the device (or respring) to apply.";
+"Channel" = "Channel";
+"Compatibility" = "Compatibility";
+"Continue" = "Continue";
+"Copied" = "Copied";
+"Copy" = "Copy";
+"Could not list cards: " = "Could not list cards: ";
+"Could not obtain a lease: " = "Could not obtain a lease: ";
+"Could not obtain access: " = "Could not obtain access: ";
+"Credits & Licenses" = "Credits & Licenses";
+"Delete" = "Delete";
+"Diagnostics" = "Diagnostics";
+"Every change backs up the original file first, and can be restored from the Backups tab." = "Every change backs up the original file first, and can be restored from the Backups tab.";
+"Every change backs up the original file here first." = "Every change backs up the original file here first.";
+"Experimental" = "Experimental";
+"Failed: " = "Failed: ";
+"Flip hidden SpringBoard preferences, such as always showing the Dynamic Island in screenshots." = "Flip hidden SpringBoard preferences, such as always showing the Dynamic Island in screenshots.";
+"For learning and research. Rewriting system files is unofficial and may make Wallet, SpringBoard or call recording behave unexpectedly. Originals are backed up first, but use at your own risk." = "For learning and research. Rewriting system files is unofficial and may make Wallet, SpringBoard or call recording behave unexpectedly. Originals are backed up first, but use at your own risk.";
+"GitHub Repository" = "GitHub Repository";
+"Hidden SpringBoard preferences" = "Hidden SpringBoard preferences";
+"Lock tone files" = "Lock tone files";
+"Locking files…" = "Locking files…";
+"Marks the files immutable so the system keeps the current tones. Silence and restore are blocked while locked." = "Marks the files immutable so the system keeps the current tones. Silence and restore are blocked while locked.";
+"No .pkpass found in the Passes directory" = "No .pkpass found in the Passes directory";
+"No backups yet" = "No backups yet";
+"No original tone backup is available." = "No original tone backup is available.";
+"No pairing file, no computer and no jailbreak. A self-signed certificate with the Siri entitlement is enough. Available features vary by iOS version, device and signing." = "No pairing file, no computer and no jailbreak. A self-signed certificate with the Siri entitlement is enough. Available features vary by iOS version, device and signing.";
+"None" = "None";
+"Not connected" = "Not connected";
+"OK" = "OK";
+"Original" = "Original";
+"Original preferences restored. Restart the device to apply." = "Original preferences restored. Restart the device to apply.";
+"Output" = "Output";
+"Preview" = "Preview";
+"Puts the original pre-write artwork files back." = "Puts the original pre-write artwork files back.";
+"Read/write failed: " = "Read/write failed: ";
+"Ready" = "Ready";
+"Replace" = "Replace";
+"Replace pass artwork" = "Replace pass artwork";
+"Replace the artwork on your Wallet passes with your own image." = "Replace the artwork on your Wallet passes with your own image.";
+"Replaces the three call-recording disclosure tones with silence. The originals are backed up before the first change and can be restored any time." = "Replaces the three call-recording disclosure tones with silence. The originals are backed up before the first change and can be restored any time.";
+"Restore" = "Restore";
+"Restore failed: " = "Restore failed: ";
+"Restore original preferences" = "Restore original preferences";
+"Restore original tones" = "Restore original tones";
+"Restore this card?" = "Restore this card?";
+"Restored %d files. Force-quit Wallet and reopen it to apply." = "Restored %d files. Force-quit Wallet and reopen it to apply.";
+"Restoring" = "Restoring";
+"Restoring tones…" = "Restoring tones…";
+"Restoring…" = "Restoring…";
+"Retry" = "Retry";
+"Run diagnostics" = "Run diagnostics";
+"Running diagnostics…" = "Running diagnostics…";
+"Scanning Wallet…" = "Scanning Wallet…";
+"Silence the call-recording disclosure tones, with a one-tap restore." = "Silence the call-recording disclosure tones, with a one-tap restore.";
+"Silence the disclosure beeps" = "Silence the disclosure beeps";
+"Silence tones" = "Silence tones";
+"Silenced" = "Silenced";
+"Silencing tones…" = "Silencing tones…";
+"Some changes only take effect after you force-quit the affected app or restart the device." = "Some changes only take effect after you force-quit the affected app or restart the device.";
+"SpringBoard Tweaks" = "SpringBoard Tweaks";
+"Status" = "Status";
+"Supported" = "Supported";
+"Supported OS" = "Supported OS";
+"System" = "System";
+"Target" = "Target";
+"The bundled silent tones are missing." = "The bundled silent tones are missing.";
+"The original recording tones were restored." = "The original recording tones were restored.";
+"The recording tones are now silent." = "The recording tones are now silent.";
+"The tone files are locked. Unlock them first." = "The tone files are locked. Unlock them first.";
+"These are unofficial changes to system files. Use only a device you own, and accept the risk yourself." = "These are unofficial changes to system files. Use only a device you own, and accept the risk yourself.";
+"These write to the user preference domain under Library/Preferences. A reboot is usually needed before SpringBoard picks them up, and whether a key is honored depends on the iOS version. The original plist is backed up before the first change." = "These write to the user preference domain under Library/Preferences. A reboot is usually needed before SpringBoard picks them up, and whether a key is honored depends on the iOS version. The original plist is backed up before the first change.";
+"This software is provided without warranty, under the GNU GPL v3." = "This software is provided without warranty, under the GNU GPL v3.";
+"Tone files locked." = "Tone files locked.";
+"Tone files unlocked." = "Tone files unlocked.";
+"Tools" = "Tools";
+"Unknown" = "Unknown";
+"Unlocking files…" = "Unlocking files…";
+"Version" = "Version";
+"Wallet" = "Wallet";
+"Wallet Card Face" = "Wallet Card Face";
+"Welcome" = "Welcome";
+"Welcome to Samae" = "Welcome to Samae";
+"What it does" = "What it does";
+"Write" = "Write";
+"Writing" = "Writing";
+"Wrote %d files (sha256 %@…). Force-quit Wallet and reopen it to refresh the artwork." = "Wrote %d files (sha256 %@…). Force-quit Wallet and reopen it to refresh the artwork.";
+"is missing" = "is missing";
+"verification failed: " = "verification failed: ";
+"Dynamic Island" = "Dynamic Island";
+"Lock Screen" = "Lock Screen";
+"Power" = "Power";
+"Status Bar" = "Status Bar";
+"Developer" = "Developer";
+"Show Dynamic Island in screenshots" = "Show Dynamic Island in screenshots";
+"On a device with a Dynamic Island, screenshots keep showing it even with no Live Activity." = "On a device with a Dynamic Island, screenshots keep showing it even with no Live Activity.";
+"Hide the Dynamic Island UI" = "Hide the Dynamic Island UI";
+"Suppresses the software Dynamic Island while using the device. The physical cutout stays." = "Suppresses the software Dynamic Island while using the device. The physical cutout stays.";
+"Show authentication debug lines" = "Show authentication debug lines";
+"Draws the red/green engineering indicators during Lock Screen authentication." = "Draws the red/green engineering indicators during Lock Screen authentication.";
+"Hide the back-to-app breadcrumb" = "Hide the back-to-app breadcrumb";
+"Removes the top-left “back to …” chip after following a link into another app." = "Removes the top-left “back to …” chip after following a link into another app.";
+"Show supervision text on Lock Screen" = "Show supervision text on Lock Screen";
+"Shows the device-supervision line on the Lock Screen." = "Shows the device-supervision line on the Lock Screen.";
+"Don’t lock after a crash" = "Don’t lock after a crash";
+"Keeps the device unlocked after a SpringBoard crash instead of returning to the Lock Screen." = "Keeps the device unlocked after a SpringBoard crash instead of returning to the Lock Screen.";
+"Hide the charging banner" = "Hide the charging banner";
+"Hides the on-screen charging notice. Charging itself is unchanged." = "Hides the on-screen charging notice. Charging itself is unchanged.";
+"Stay awake while charging" = "Stay awake while charging";
+"Keeps the screen from auto-dimming and locking while connected to power." = "Keeps the screen from auto-dimming and locking while connected to power.";
+"Hide low power alerts" = "Hide low power alerts";
+"Hides the low-battery prompts. It does not turn on Low Power Mode." = "Hides the low-battery prompts. It does not turn on Low Power Mode.";
+"Show build number in the status bar" = "Show build number in the status bar";
+"Replaces the status-bar clock area with the system build number." = "Replaces the status-bar clock area with the system build number.";
+"Freeze the Clock icon second hand" = "Freeze the Clock icon second hand";
+"Metal performance HUD" = "Metal performance HUD";
+"Forces the Metal performance overlay on apps that render with Metal." = "Forces the Metal performance overlay on apps that render with Metal.";
+"Accessory developer mode" = "Accessory developer mode";
+"Enables the accessory developer options." = "Enables the accessory developer options.";
+"No activity yet." = "No activity yet.";
+"Session Log" = "Session Log";
+"Clear" = "Clear";
+"What each operation did" = "What each operation did";
+
+/* v0.3 — respring + structured log */
+"Refresh SpringBoard" = "Refresh SpringBoard";
+"Reload the home screen to apply system changes" = "Reload the home screen to apply system changes";
+"Respring now" = "Respring now";
+"Changes written. Respring or restart the device to apply them." = "Changes written. Respring or restart the device to apply them.";
+"Original preferences restored. Respring or restart the device to apply them." = "Original preferences restored. Respring or restart the device to apply them.";
+"These are written through cfprefsd, the same domain SpringBoard reads. SpringBoard usually picks them up after a respring; whether a key is honored depends on the iOS version. The original plist is backed up before the first change." = "These are written through cfprefsd, the same domain SpringBoard reads. SpringBoard usually picks them up after a respring; whether a key is honored depends on the iOS version. The original plist is backed up before the first change.";
+"Info" = "Info";
+"Success" = "Success";
+"Warning" = "Warning";
+"Error" = "Error";
+"All Levels" = "All Levels";
+"Search log" = "Search log";
+"Filter by level" = "Filter by level";
+"No entries match this filter." = "No entries match this filter.";
+"Share Log" = "Share Log";
+"Samae is released under the GNU GPL v3. Source is available in the repository above." = "Samae is released under the GNU GPL v3. Source is available in the repository above.";
+"NeoSpring respring is a WebKit-based technique. It is not a jailbreak and does not modify system binaries." = "NeoSpring respring is a WebKit-based technique. It is not a jailbreak and does not modify system binaries.";
+"Silence recording tones" = "Silence recording tones";
+"Original tones backed up" = "Original tones backed up";
+"Tones silenced" = "Tones silenced";
+"Original tones" = "Original tones";
+"Checking…" = "Checking…";
+"Recording beeps are off" = "Recording beeps are off";
+"Default disclosure beeps play" = "Default disclosure beeps play";
+"Reading current state…" = "Reading current state…";
+"Override carrier, time, battery and bars" = "Override carrier, time, battery and bars";
+"Carrier name" = "Carrier name";
+"Carrier text" = "Carrier text";
+"The primary cellular name shown in the status bar." = "The primary cellular name shown in the status bar.";
+"Clock text" = "Clock text";
+"Battery percentage" = "Battery percentage";
+"Shown value" = "Shown value";
+"Cellular bars" = "Cellular bars";
+"Bars" = "Bars";
+"Wi-Fi bars" = "Wi-Fi bars";
+"Restore original status bar" = "Restore original status bar";
+"Writes /var/mobile/Library/SpringBoard/statusBarOverrides, which SpringBoard reads directly. Refresh SpringBoard after applying. The original is backed up before the first change." = "Writes /var/mobile/Library/SpringBoard/statusBarOverrides, which SpringBoard reads directly. Refresh SpringBoard after applying. The original is backed up before the first change.";
+"Later" = "Later";
+"Status bar overrides written. Refresh SpringBoard to apply." = "Status bar overrides written. Refresh SpringBoard to apply.";
+"Status bar restored. Refresh SpringBoard to apply." = "Status bar restored. Refresh SpringBoard to apply.";
+"Carrier" = "Carrier";
+"Second SIM name" = "Second SIM name";
+"Second SIM bars" = "Second SIM bars";
+"Override the cellular name shown in the status bar. The second SIM only appears on a dual-SIM device." = "Override the cellular name shown in the status bar. The second SIM only appears on a dual-SIM device.";
+"Carrier, battery and bars (dual-SIM)" = "Carrier, battery and bars (dual-SIM)";
+"Hidden preference toggles" = "Hidden preference toggles";
+"did not stick in cfprefsd" = "did not stick in cfprefsd";
+"This build is signed with an application-identifier that belongs to another app, so the helper service refuses the connection. Re-sign with a wildcard profile or one whose app id matches com.hitori.samae." = "This build is signed with an application-identifier that belongs to another app, so the helper service refuses the connection. Re-sign with a wildcard profile or one whose app id matches com.hitori.samae.";
+"iOS 27 only supports the carrier name and signal bars; battery, clock and Wi-Fi have no equivalent. Set a carrier name first." = "iOS 27 only supports the carrier name and signal bars; battery, clock and Wi-Fi have no equivalent. Set a carrier name first.";
+"could not build StatusBarOverrides.archive" = "could not build StatusBarOverrides.archive";
+"verification failed: StatusBarOverrides.archive" = "verification failed: StatusBarOverrides.archive";
+"iOS 27 reads StatusBarOverrides.archive: only the carrier name and signal bars have an equivalent. Battery, clock and Wi-Fi are hidden here. Refresh SpringBoard after applying." = "iOS 27 reads StatusBarOverrides.archive: only the carrier name and signal bars have an equivalent. Battery, clock and Wi-Fi are hidden here. Refresh SpringBoard after applying.";
+"Carrier override written to StatusBarOverrides.archive. iOS 27 replaces the whole cellular entry, so the signal bars may read 0 until a reboot restores the stock entry. Refresh SpringBoard to apply." = "Carrier override written to StatusBarOverrides.archive. iOS 27 replaces the whole cellular entry, so the signal bars may read 0 until a reboot restores the stock entry. Refresh SpringBoard to apply.";
+"iOS 27 reads StatusBarOverrides.archive: only the carrier name and signal bars have an equivalent. Battery, clock and Wi-Fi are hidden here. Applying replaces the whole cellular entry, so signal bars can read 0; a reboot restores the stock entry." = "iOS 27 reads StatusBarOverrides.archive: only the carrier name and signal bars have an equivalent. Battery, clock and Wi-Fi are hidden here. Applying replaces the whole cellular entry, so signal bars can read 0; a reboot restores the stock entry.";
+"iOS 27 can only override the carrier name: turn on “Carrier name”, type a name, then apply." = "iOS 27 can only override the carrier name: turn on “Carrier name”, type a name, then apply.";
+"Carrier name written. Refresh SpringBoard to apply. After restoring, reboot immediately or SpringBoard may write the old name back." = "Carrier name written. Refresh SpringBoard to apply. After restoring, reboot immediately or SpringBoard may write the old name back.";
+"Status bar restored. Refreshing SpringBoard now." = "Status bar restored. Refreshing SpringBoard now.";
+"Enable at least one status bar override before applying." = "Enable at least one status bar override before applying.";
+"Status bar overrides written. Refresh SpringBoard to apply. When restoring later, reboot immediately without respringing." = "Status bar overrides written. Refresh SpringBoard to apply. When restoring later, reboot immediately without respringing.";
+"Original status bar restored. Restart your device without refreshing SpringBoard." = "Original status bar restored. Restart your device without refreshing SpringBoard.";
+"Status bar archive removed. Reboot your device immediately without respringing — respringing causes SpringBoard to write the old override back from systemstatusd." = "Status bar archive removed. Reboot your device immediately without respringing — respringing causes SpringBoard to write the old override back from systemstatusd.";
+"Changes written. Refresh SpringBoard to apply them." = "Changes written. Refresh SpringBoard to apply them.";
+"Original preferences restored. Refresh SpringBoard to apply." = "Original preferences restored. Refresh SpringBoard to apply.";
+"iOS 27 gates this key to internal builds; customer builds may ignore it." = "iOS 27 gates this key to internal builds; customer builds may ignore it.";
+"Change Card Face" = "Change Card Face";
+"Restore Original Card Face" = "Restore Original Card Face";
+"Card Info" = "Card Info";
+"Name" = "Name";
+"Subtitle" = "Subtitle";
+"Type" = "Type";
+"Backup History" = "Backup History";
+"Card" = "Card";
+"Crop & Preview" = "Crop & Preview";
+"Drag to reposition and pinch to zoom." = "Drag to reposition and pinch to zoom.";
+"Zoom" = "Zoom";
+"Reset Crop" = "Reset Crop";
+"Custom App Icons" = "Custom App Icons";
+"Replace icons & auto-hide originals" = "Replace icons & auto-hide originals";
+"Add Custom Icon" = "Add Custom Icon";
+"Themed Icons" = "Themed Icons";
+"Restore All & Original Layout" = "Restore All & Original Layout";
+"Restore all custom icons?" = "Restore all custom icons?";
+"This removes all Samae WebClips and restores your original Home Screen layout." = "This removes all Samae WebClips and restores your original Home Screen layout.";
+"Target App" = "Target App";
+"Choose from Home Screen" = "Choose from Home Screen";
+"Bundle ID (e.g. com.tencent.xin)" = "Bundle ID (e.g. com.tencent.xin)";
+"Display Name" = "Display Name";
+"Icon Image" = "Icon Image";
+"Choose Icon Image" = "Choose Icon Image";
+"Change Icon Image" = "Change Icon Image";
+"Auto-hide original app & replace in place" = "Auto-hide original app & replace in place";
+"Moves the original app icon into the App Library and places the custom icon in its exact Home Screen spot after a SpringBoard refresh." = "Moves the original app icon into the App Library and places the custom icon in its exact Home Screen spot after a SpringBoard refresh.";
+"New Custom Icon" = "New Custom Icon";
+"Home Screen Apps" = "Home Screen Apps";
+"Search apps or Bundle ID" = "Search apps or Bundle ID";
+"Enter a valid Bundle ID (for example com.tencent.xin)." = "Enter a valid Bundle ID (for example com.tencent.xin).";
+"Enter a display name for the icon." = "Enter a display name for the icon.";
+"Applying custom icon…" = "Applying custom icon…";
+"Custom icon applied. Refresh SpringBoard to see it on your Home Screen." = "Custom icon applied. Refresh SpringBoard to see it on your Home Screen.";
+"Original app icon restored. Refresh SpringBoard to apply." = "Original app icon restored. Refresh SpringBoard to apply.";
+"All custom icons removed and original layout restored. Refresh SpringBoard to apply." = "All custom icons removed and original layout restored. Refresh SpringBoard to apply.";
+"Hide Icons" = "Hide Icons";
+"Hide VPN" = "Hide VPN";
+"Hide Location" = "Hide Location";
+"Hide Rotation Lock" = "Hide Rotation Lock";
+"Hide Alarm" = "Hide Alarm";
+"Hide Silent Bell" = "Hide Silent Bell";
+"Hide Focus" = "Hide Focus";
+
+"Cannot read PNG" = "Cannot read PNG";
+"Custom icons removed. Refresh SpringBoard to apply." = "Custom icons removed. Refresh SpringBoard to apply.";
+"Done" = "Done";
+"Drafts loaded. Review Status Bar and SpringBoard Tweaks, then tap Apply in each tool." = "Drafts loaded. Review Status Bar and SpringBoard Tweaks, then tap Apply in each tool.";
+"Export settings" = "Export settings";
+"Import icon theme" = "Import icon theme";
+"Import or export settings and presets" = "Import or export settings and presets";
+"Import settings" = "Import settings";
+"Invalid or duplicate Bundle ID" = "Invalid or duplicate Bundle ID";
+"JSON includes status bar settings, presets and supported preference switches. It excludes images, certificates and system backups." = "JSON includes status bar settings, presets and supported preference switches. It excludes images, certificates and system backups.";
+"Load settings" = "Load settings";
+"Preset name" = "Preset name";
+"Preview unavailable" = "Preview unavailable";
+"Remove custom icons and keep current layout" = "Remove custom icons and keep current layout";
+"Remove only custom icons and keep your current Home Screen layout?" = "Remove only custom icons and keep your current Home Screen layout?";
+"Reset one item" = "Reset one item";
+"Restore the first layout backup? Later Home Screen changes will be lost." = "Restore the first layout backup? Later Home Screen changes will be lost.";
+"Save" = "Save";
+"Save current preset" = "Save current preset";
+"Select PNG files" = "Select PNG files";
+"Select PNGs named by Bundle ID, for example com.apple.Maps.png. Review titles before applying." = "Select PNGs named by Bundle ID, for example com.apple.Maps.png. Review titles before applying.";
+"Select a preset or reset an item, then tap Apply." = "Select a preset or reset an item, then tap Apply.";
+"Status bar presets" = "Status bar presets";
+"This replaces drafts and saved presets. Review each tool and tap Apply before leaving the app." = "This replaces drafts and saved presets. Review each tool and tap Apply before leaving the app.";
+"Title" = "Title";
+"Transfer settings" = "Transfer settings";
+"Use a unique name of up to 48 characters." = "Use a unique name of up to 48 characters.";
+"Back up your device before making changes. Modifying system files carries a risk of SpringBoard crashes, Recovery Mode, or data loss." = "Back up your device before making changes. Modifying system files carries a risk of SpringBoard crashes, Recovery Mode, or data loss.";
+"These are unofficial changes to system files. Use only on a device you own, and you assume all risk. The developer is not responsible for bootloops or data loss." = "These are unofficial changes to system files. Use only on a device you own, and you assume all risk. The developer is not responsible for bootloops or data loss.";
+"This software is provided as-is without warranty, under the GNU GPL v3." = "This software is provided as-is without warranty, under the GNU GPL v3.";
+"Network type" = "Network type";
+"Satellite" = "Satellite";
+"Hide Bluetooth" = "Hide Bluetooth";
+"Show seconds in system time (HH:mm:ss)" = "Show seconds in system time (HH:mm:ss)";
+"Sets AppleICUTimeFormatStrings so system time displays seconds. Force-restart after applying." = "Displays seconds in system and app timestamps (does not affect the status bar).";
+"Date & Time" = "Date & Time";
+"Camera" = "Camera";
+"Live histogram" = "Live histogram";
+"Shows a real-time luminance/color histogram in the Camera viewfinder." = "Shows a real-time luminance/color histogram in the Camera viewfinder.";
+"Telephoto zoom PIP" = "Telephoto zoom PIP";
+"Shows a corner framing preview window when zoomed in." = "Shows a corner framing preview window when zoomed in.";
+"Lock button as shutter" = "Lock button as shutter";
+"Press the Side button to take a photo in Camera." = "Press the Side button to take a photo in Camera.";
+"Viewfinder pro indicators" = "Viewfinder pro indicators";
+"Enables top-bar capture indicators in the Camera viewfinder." = "Enables top-bar capture indicators in the Camera viewfinder.";
+"Always show shutter speed" = "Always show shutter speed";
+"Keeps the live exposure duration visible in the viewfinder." = "Keeps the live exposure duration visible in the viewfinder.";
+"Always show white balance" = "Always show white balance";
+"Keeps the live white balance visible in the viewfinder." = "Keeps the live white balance visible in the viewfinder.";
+"Dual front & rear video" = "Dual front & rear video";
+"Enables simultaneous front and rear video recording in Camera." = "Enables simultaneous front and rear video recording in Camera.";
+"System Tweaks" = "System Tweaks";
+"Hidden camera switches" = "Live histogram, zoom PIP and pro indicators";
+"App Badges" = "App Badges";
+"Customize or clear Home Screen red badges" = "Customize or clear Home Screen red badges";
+"Clear All App Badges" = "Clear All App Badges";
+"Clear all app badges?" = "Clear all app badges?";
+"Clear All" = "Clear All";
+"Apps" = "Apps";
+"Number or text (empty to clear)" = "Number or text (empty to clear)";
+"Loading app badges…" = "Loading app badges…";
+"Updating badge…" = "Updating badge…";
+"Clearing all badges…" = "Clearing all badges…";
+"applicationState.db not found." = "App badge database not found.";
+"Badge updated. Refresh SpringBoard to apply (or force-restart if it doesn't update)." = "Badge updated. Refresh SpringBoard to apply (or force-restart if it doesn't update).";
+"All badges cleared. Refresh SpringBoard to apply (or force-restart if they don't clear)." = "All badges cleared. Refresh SpringBoard to apply (or force-restart if they don't clear).";
+"Clears all Home Screen red notification badges." = "Clears all Home Screen red notification badges.";
+"Clear App Badge" = "Clear App Badge";
+"Clears the Home Screen red notification badge for a single app." = "Clears the Home Screen red notification badge for a single app.";
+"App" = "App";
+"Clear badge for ${app}" = "Clear badge for ${app}";
+"Clear Badges & Respring" = "Clear Badges & Respring";
+"Clears all Home Screen red badges and refreshes SpringBoard." = "Clears all Home Screen red badges and refreshes SpringBoard.";
+"Clears all badges or a single app's badge, then refreshes SpringBoard." = "Clears all badges or a single app's badge, then refreshes SpringBoard.";
+"Leave empty to clear all apps." = "Leave empty to clear all apps.";
+"Clear badge for ${app} and respring" = "Clear badge for ${app} and respring";
+"Set Up Access" = "Set Up Access";
+"Carrier Folder" = "Carrier Folder";
+"Test Access" = "Test Access";
+"Pick any folder under On My iPhone" = "Pick any folder under On My iPhone";
+"Check the exploit against system folders" = "Check the exploit against system folders";
+"Pick any folder under On My iPhone. Samae only uses its FileProvider identifier; its contents are never read." = "Pick any folder under On My iPhone. Samae only uses its FileProvider identifier; its contents are never read.";
+"That folder is not a Files provider folder. Pick a folder under On My iPhone." = "That folder is not a Files provider folder. Pick a folder under On My iPhone.";
+"Set up a carrier folder under On My iPhone in Tools → Access." = "Set up a carrier folder under On My iPhone in Tools → Access.";
+"The carrier folder could not be saved: " = "The carrier folder could not be saved: ";
+
+
+/* PosterBoard (Wallpapers) */
+"Could not find the PosterBoard container. Set up access first." = "Could not find the PosterBoard container. Set up access first.";
+"%@ is not a valid .tendies archive." = "%@ is not a valid .tendies archive.";
+"%@ is an invalid .tendies archive: %@" = "%@ is an invalid .tendies archive: %@";
+"No wallpaper descriptors were found in %@." = "No wallpaper descriptors were found in %@.";
+"Apply Wallpapers" = "Apply Wallpapers";
+"Writes the imported wallpaper packs into PosterBoard. Open PosterBoard afterwards and close it from the App Switcher to apply." = "Writes the imported wallpaper packs into PosterBoard. Open PosterBoard afterwards and close it from the App Switcher to apply.";
+"Import .tendies" = "Import .tendies";
+"Browse Wallpapers" = "Browse Wallpapers";
+"Import up to about 5 wallpaper packs at a time. Importing many at once is not recommended." = "Import up to about 5 wallpaper packs at a time. Importing many at once is not recommended.";
+"Imported" = "Imported";
+"Applying…" = "Applying…";
+"Open PosterBoard" = "Open PosterBoard";
+"Applied %d descriptor(s). Open PosterBoard, then close it from the App Switcher to finish." = "Applied %d descriptor(s). Open PosterBoard, then close it from the App Switcher to finish.";
+"Loading wallpapers…" = "Loading wallpapers…";
+"Couldn't load wallpapers" = "Couldn't load wallpapers";
+"Search wallpapers" = "Search wallpapers";
+"Import Failed" = "Import Failed";
+"Add to Imported" = "Add to Imported";
+"Wallpapers" = "Wallpapers";
+"Apply PosterBoard .tendies packs" = "Apply PosterBoard .tendies packs";
+"Try Again" = "Try Again";
+"No results" = "No results";
+
+
+/* SpringBoard: AirDrop + Writing Direction */
+"AirDrop" = "AirDrop";
+"Writing Direction" = "Writing Direction";
+"Keep AirDrop on Everyone" = "Keep AirDrop on Everyone";
+"Overrides the 10-minute limit so AirDrop stays on “Everyone” instead of reverting to Contacts Only." = "Overrides the 10-minute limit so AirDrop stays on “Everyone” instead of reverting to Contacts Only.";
+"Force right-to-left layout" = "Force right-to-left layout";
+"Forces the whole system UI into right-to-left writing direction, regardless of language. Force-restart after applying." = "Forces the whole system UI into right-to-left writing direction, regardless of language. Force-restart after applying.";
+"Force left-to-right layout" = "Force left-to-right layout";
+"Forces the whole system UI into left-to-right writing direction, regardless of language. Force-restart after applying." = "Forces the whole system UI into left-to-right writing direction, regardless of language. Force-restart after applying.";
+"iOS 27 may ignore SpringBoard writes from a sandboxed app — test and verify it sticks." = "iOS 27 may ignore SpringBoard writes from a sandboxed app — test and verify it sticks.";
+
+
+/* SpringBoard: idle slider, Liquid Glass, Reduce Motion */
+"Minimum Lock Screen idle time" = "Minimum Lock Screen idle time";
+"Disable the glass dock" = "Disable the glass dock";
+"Turns off the Liquid Glass dock background and uses the legacy opaque dock." = "Turns off the Liquid Glass dock background and uses the legacy opaque dock.";
+"Force Liquid Glass fallback" = "Force Liquid Glass fallback";
+"Forces the Solarium (Liquid Glass) fallback appearance, reverting newer glass surfaces to the legacy look." = "Forces the Solarium (Liquid Glass) fallback appearance, reverting newer glass surfaces to the legacy look.";
+"Liquid Glass" = "Liquid Glass";
+"Open Reduce Motion settings" = "Open Reduce Motion settings";
+"If a tweak doesn’t take effect after Apply: apply it, open Reduce Motion, turn it on then off, and reboot your device." = "If a tweak doesn’t take effect after Apply: apply it, open Reduce Motion, turn it on then off, and reboot your device.";
+
+
+/* Icon theme repo + folder import */
+"Invalid repository URL." = "Invalid repository URL.";
+"Could not load the repository." = "Could not load the repository.";
+"Could not download the theme." = "Could not download the theme.";
+"The theme archive could not be opened." = "The theme archive could not be opened.";
+"No icons named by Bundle ID were found." = "No icons named by Bundle ID were found.";
+"The folder could not be read." = "The folder could not be read.";
+"Repository JSON URL" = "Repository JSON URL";
+"Load" = "Load";
+"Use default repo" = "Use default repo";
+"Paste any Cowabunga-format icon-themes.json URL, or use the built-in repo." = "Paste any Cowabunga-format icon-themes.json URL, or use the built-in repo.";
+"Loading themes…" = "Loading themes…";
+"Downloading" = "Downloading";
+"This theme has no valid download URL." = "This theme has no valid download URL.";
+"Browse Theme Repo" = "Browse Theme Repo";
+"Import Theme Folder" = "Import Theme Folder";
+"Pick an online theme, a theme folder (files named by Bundle ID such as com.apple.Maps-large.png), or individual PNGs. Review titles before applying." = "Pick an online theme, a theme folder (files named by Bundle ID such as com.apple.Maps-large.png), or individual PNGs. Review titles before applying.";
+
+
+/* Liquid Glass extra keys */
+"Disable glass specular highlights" = "Disable glass specular highlights";
+"Removes the Liquid Glass specular/shine highlights across system surfaces." = "Removes the Liquid Glass specular/shine highlights across system surfaces.";
+"Disallow glass Lock Screen clock" = "Disallow glass Lock Screen clock";
+"Stops the Lock Screen time from using the Liquid Glass treatment." = "Stops the Lock Screen time from using the Liquid Glass treatment.";
+"Icon visibility override" = "Icon visibility override";
+"Toggles the SBIconVisibility override. Test the effect on your build." = "Toggles the SBIconVisibility override. Test the effect on your build.";
+
+
+/* Icon ownership filter */
+"None of the theme's icons match apps installed on this device." = "None of the theme's icons match apps installed on this device.";
+"Applied %d icon(s); skipped %d not installed. " = "Applied %d icon(s); skipped %d not installed. ";
+
+
+/* Settings tab */
+"Glass tool icons" = "Glass tool icons";
+"Use Liquid Glass icon badges instead of the colored ones." = "Use Liquid Glass icon badges instead of the colored ones.";
+"Appearance" = "Appearance";
+"Glass badges use native Liquid Glass on iOS 26+, with a translucent fallback on earlier versions." = "Glass badges use native Liquid Glass on iOS 26+, with a translucent fallback on earlier versions.";
+"Settings" = "Settings";
+
+
+/* Icon force-restore */
+"No IconState backup to restore." = "No IconState backup to restore.";
+"Icon layout restored from backup. Refresh SpringBoard or reboot to apply." = "Icon layout restored from backup. Refresh SpringBoard or reboot to apply.";
+"Restore icon layout from backup" = "Restore icon layout from backup";
+
+
+/* Language picker */
+"Language" = "Language";
+"System Default" = "System Default";
+"Choose the app language. Restart the app to apply." = "Choose the app language. Restart the app to apply.";
+"Restart required" = "Restart required";
+"Change the language, then quit and reopen the app." = "Change the language, then quit and reopen the app.";
+
+
+/* Theme browser */
+"Saved" = "Saved";
+"Online" = "Online";
+"Paste any Cowabunga-format themes JSON URL, or use the built-in repo." = "Paste any Cowabunga-format themes JSON URL, or use the built-in repo.";
+"Browse Passcode Themes" = "Browse Passcode Themes";
+
+
+/* Home Screen presets + theme browser */
+"Save current Home Screen" = "Save current Home Screen";
+"Home Screen Presets" = "Home Screen Presets";
+"Save the whole Home Screen — including the current theme — then switch back anytime." = "Save the whole Home Screen — including the current theme — then switch back anytime.";
+"Save Home Screen" = "Save Home Screen";
+"Save the current Home Screen layout and applied theme under a name." = "Save the current Home Screen layout and applied theme under a name.";
+"Home Screen" = "Home Screen";
+"Saving Home Screen…" = "Saving Home Screen…";
+"Restoring Home Screen…" = "Restoring Home Screen…";
+"Home Screen saved." = "Home Screen saved.";
+"Home Screen restored. Refresh SpringBoard to see it." = "Home Screen restored. Refresh SpringBoard to see it.";
+"Couldn’t save: " = "Couldn’t save: ";
+"Couldn’t restore: " = "Couldn’t restore: ";
+"Enter a name for this Home Screen." = "Enter a name for this Home Screen.";
+"Could not read the current Home Screen state." = "Could not read the current Home Screen state.";
+"That Home Screen backup is missing." = "That Home Screen backup is missing.";
+"That Home Screen backup is empty." = "That Home Screen backup is empty.";
+"Loading" = "Loading";
+
+/* view toggle */
+"View" = "View";
+"Grid" = "Grid";
+"List" = "List";
+
+/* System tweaks: Display/Safari/Clipboard/Accessibility + tone */
+"Display" = "Display";
+"Safari" = "Safari";
+"Clipboard" = "Clipboard";
+"Accessibility" = "Accessibility";
+"External display high refresh rate & VRR" = "External display high refresh rate & VRR";
+"Unlimited Safari tabs" = "Unlimited Safari tabs";
+"Safari automatic dark mode for web pages" = "Safari automatic dark mode for web pages";
+"Disable Universal Clipboard only" = "Disable Universal Clipboard only";
+"Announce all silent pastes" = "Announce all silent pastes";
+"Play sound on paste" = "Play sound on paste";
+"Hide Back Tap confirmation banner" = "Hide Back Tap confirmation banner";
+"Music Haptics enhanced percussion" = "Music Haptics enhanced percussion";
+"Music Haptics enhanced vocals" = "Music Haptics enhanced vocals";
+"AssistiveTouch bubble mode" = "AssistiveTouch bubble mode";
+"Unlocks high refresh rate and Variable Refresh Rate (VRR) on external USB-C displays." = "Unlocks high refresh rate and Variable Refresh Rate (VRR) on external USB-C displays.";
+"Removes Safari’s 500-tab limit." = "Removes Safari’s 500-tab limit.";
+"Enables Safari’s built-in automatic dark appearance for light websites (iOS 27+)." = "Enables Safari’s built-in automatic dark appearance for light websites (iOS 27+).";
+"Stops cross-device clipboard sync while keeping Handoff enabled." = "Stops cross-device clipboard sync while keeping Handoff enabled.";
+"Forces the top paste banner even for silently allowed background reads." = "Forces the top paste banner even for silently allowed background reads.";
+"Plays a system alert sound whenever an app reads or pastes from the clipboard." = "Plays a system alert sound whenever an app reads or pastes from the clipboard.";
+"Suppresses the top notification banner when triggering Back Tap." = "Suppresses the top notification banner when triggering Back Tap.";
+"Boosts drum and percussion tactile feedback in Music Haptics." = "Boosts drum and percussion tactile feedback in Music Haptics.";
+"Boosts vocal tactile feedback in Music Haptics." = "Boosts vocal tactile feedback in Music Haptics.";
+"Enables the floating bubble interaction style for AssistiveTouch." = "Enables the floating bubble interaction style for AssistiveTouch.";
+"No modifiable disclosure tone files were found." = "No modifiable disclosure tone files were found.";
+
+/* Support links */
+"Support" = "Support";
+"Donate via PayPal" = "Donate via PayPal";
+"Report an issue on GitHub" = "Report an issue on GitHub";
+"Join the Discord" = "Join the Discord";
+"Donations are optional and always appreciated. Use GitHub to report bugs, or Discord for help and updates." = "Donations are optional and always appreciated. Use GitHub to report bugs, or Discord for help and updates.";
+
+/* Icon Themes redesign */
+"Icon Themes" = "Icon Themes";
+"Browse icon themes" = "Browse icon themes";
+"Online themes and your saved ones, in one place" = "Online themes and your saved ones, in one place";
+"Import theme from a folder" = "Import theme from a folder";
+"Set one app’s icon" = "Set one app’s icon";
+"Advanced: pick PNG files" = "Advanced: pick PNG files";
+"Tap a theme to apply it. Only apps you have installed are themed, and your layout is backed up first." = "Tap a theme to apply it. Only apps you have installed are themed, and your layout is backed up first.";
+
+/* Wallpapers redesign */
+"Animated previews, sorted by category and awards" = "Animated previews, sorted by category and awards";
+"Get Wallpapers" = "Get Wallpapers";
+"Nothing added yet. Browse or import a wallpaper to get started." = "Nothing added yet. Browse or import a wallpaper to get started.";
+"Remove All" = "Remove All";
+"Ready to Apply" = "Ready to Apply";
+"More than 5 packs at once is not recommended — apply in smaller batches." = "More than 5 packs at once is not recommended — apply in smaller batches.";
+"Remove all added wallpapers?" = "Remove all added wallpapers?";
+"Animate previews" = "Animate previews";
+"Reload" = "Reload";
+"Wallpaper Source…" = "Wallpaper Source…";
+"Wallpaper Source" = "Wallpaper Source";
+"Paste a JSON feed in the Nugget-Wallpapers format, or use the built-in repo." = "Paste a JSON feed in the Nugget-Wallpapers format, or use the built-in repo.";
+"Category" = "Category";
+"%d wallpapers" = "%d wallpapers";
+"Sort" = "Sort";
+"Remove from Ready to Apply" = "Remove from Ready to Apply";
+"Add to Ready to Apply" = "Add to Ready to Apply";
+"Apple" = "Apple";
+"Community" = "Community";
+"%d ready to apply" = "%d ready to apply";
+"More than 5 at once is not recommended" = "More than 5 at once is not recommended";
+"All" = "All";
+"Featured" = "Featured";
+"Name (A–Z)" = "Name (A–Z)";
+"Newest first" = "Newest first";
+"Contest winners first" = "Contest winners first";
+"Contest winners" = "Contest winners";
+"Everything else" = "Everything else";
+
+/* Glass + animation tweaks */
+"Animations" = "Animations";
+"Disallow glass buttons" = "Disallow glass buttons";
+"Stops SpringBoard buttons from using the Liquid Glass material." = "Stops SpringBoard buttons from using the Liquid Glass material.";
+"Disallow glass on the Lock Screen" = "Disallow glass on the Lock Screen";
+"Turns off the Liquid Glass treatment across the Lock Screen." = "Turns off the Liquid Glass treatment across the Lock Screen.";
+"Disable icon fly-in animation" = "Disable icon fly-in animation";
+"Skips the animation of Home Screen icons flying in after unlocking or closing an app." = "Skips the animation of Home Screen icons flying in after unlocking or closing an app.";
+
+/* Skip apps + Configuration Profiles */
+"Skip Clock" = "Skip Clock";
+"Skip Calendar" = "Skip Calendar";
+"Leave These Apps Alone" = "Leave These Apps Alone";
+"Clock and Calendar animate their icons (seconds hand, today’s date). Theming them freezes that, so they are skipped by default." = "Clock and Calendar animate their icons (seconds hand, today’s date). Theming them freezes that, so they are skipped by default.";
+"Configuration Profiles" = "Configuration Profiles";
+"Edit restriction & supervision switches" = "Edit restriction & supervision switches";
+"Edit the restriction and supervision switches stored in the device configuration profiles. Originals are backed up before the first change." = "Edit the restriction and supervision switches stored in the device configuration profiles. Originals are backed up before the first change.";
+"Restrictions (UserSettings)" = "Restrictions (UserSettings)";
+"Supervision (CloudConfigurationDetails)" = "Supervision (CloudConfigurationDetails)";
+"Changes here take effect after you reboot the device." = "Changes here take effect after you reboot the device.";
+"Loading…" = "Loading…";
+"No editable switches were found." = "No editable switches were found.";
+"%d switches" = "%d switches";
+"Search switches" = "Search switches";
+"Restore original" = "Restore original";
+"Restore original profile?" = "Restore original profile?";
+"Writes the backed-up copy from before your first edit." = "Writes the backed-up copy from before your first edit.";
+"Reboot to apply." = "Reboot to apply.";
+"Saved." = "Saved.";
+"Saved. Reboot your device to apply the changes." = "Saved. Reboot your device to apply the changes.";
+"%@ was not found on this device." = "%@ was not found on this device.";
+"%@ could not be read." = "%@ could not be read.";
+
+/* Experimental iOS 27.3 tweaks */
+"These keys are from iOS 27.3. They are unlocked here for every user to try, but may have no effect on earlier versions." = "These keys are from iOS 27.3. They are unlocked here for every user to try, but may have no effect on earlier versions.";
+"Force all apps to support limited resizing" = "Force all apps to support limited resizing";
+"Lets every app be resized into the new limited window sizes, even apps that do not opt in." = "Lets every app be resized into the new limited window sizes, even apps that do not opt in.";
+"Force Butterfly" = "Force Butterfly";
+"Forces the internal “Butterfly” layout mode on." = "Forces the internal “Butterfly” layout mode on.";
+"Show Home Screen search button" = "Show Home Screen search button";
+"Shows the Search button above the dock on the Home Screen." = "Shows the Search button above the dock on the Home Screen.";
+"Horizontal Reachability" = "Horizontal Reachability";
+"Enables horizontal Reachability on devices that support it." = "Enables horizontal Reachability on devices that support it.";
+"Require fresh touch" = "Require fresh touch";
+"Requires a new, fresh touch before certain gestures are recognized." = "Requires a new, fresh touch before certain gestures are recognized.";
+"Support vertical bars" = "Support vertical bars";
+"Enables the vertical status-bar layout where supported." = "Enables the vertical status-bar layout where supported.";
+"Show hinge angle HUD" = "Show hinge angle HUD";
+"Shows a developer overlay with the device hinge angle (foldable hardware)." = "Shows a developer overlay with the device hinge angle (foldable hardware).";
+"Single-tap status bar opens Control Center" = "Single-tap status bar opens Control Center";
+"Opens Control Center with a single tap on the status bar instead of a swipe." = "Opens Control Center with a single tap on the status bar instead of a swipe.";
+
+/* Dialer Theme */
+"Dialer Theme" = "Dialer Theme";
+"Replace the Phone dialpad key artwork" = "Replace the Phone dialpad key artwork";
+"Could not find the Phone app's dialer cache. Open the Phone app once, then try again." = "Could not find the Phone app's dialer cache. Open the Phone app once, then try again.";
+"No dialer key images were found to theme." = "No dialer key images were found to theme.";
+"No dialer backup is available." = "No dialer backup is available.";
+"Discard changes" = "Discard changes";
+"Reload current keys" = "Reload current keys";
+"Restore original dialer keys" = "Restore original dialer keys";
+"Restore original dialer keys?" = "Restore original dialer keys?";
+"Writes the backed-up original key images. Open the Phone app and switch appearance afterwards." = "Writes the backed-up original key images. Open the Phone app and switch appearance afterwards.";
+"Tap a key to pick an image, then Apply. Images are resized to the original key size." = "Tap a key to pick an image, then Apply. Images are resized to the original key size.";
+"Done. Open the Phone app and switch its appearance (or restart) until the new keys appear. Do not force-quit the Phone app." = "Done. Open the Phone app and switch its appearance (or restart) until the new keys appear. Do not force-quit the Phone app.";
+
+/* Change Resolution + passcode-to-dialer */
+"Change Resolution" = "Change Resolution";
+"Set a custom render resolution" = "Set a custom render resolution";
+"Resolution" = "Resolution";
+"This device" = "This device";
+"Current override" = "Current override";
+"New resolution" = "New resolution";
+"Choose a preset" = "Choose a preset";
+"Width" = "Width";
+"Height" = "Height";
+"Apply resolution" = "Apply resolution";
+"Apply this resolution?" = "Apply this resolution?";
+"Restore original resolution" = "Restore original resolution";
+"Restore original resolution?" = "Restore original resolution?";
+"Width 320–4096, height 480–4096. Portrait pixel values (e.g. 1179 × 2556)." = "Width 320–4096, height 480–4096. Portrait pixel values (e.g. 1179 × 2556).";
+"Changing the resolution can make the UI blurry or unusable. Respring or reboot to apply, and use Restore if anything looks wrong." = "Changing the resolution can make the UI blurry or unusable. Respring or reboot to apply, and use Restore if anything looks wrong.";
+"The original plist is backed up first. Respring or reboot to see the change." = "The original plist is backed up first. Respring or reboot to see the change.";
+"Writes back the original plist (or removes it if it did not exist). Respring or reboot to apply." = "Writes back the original plist (or removes it if it did not exist). Respring or reboot to apply.";
+"Resolution set to " = "Resolution set to ";
+"Respring or reboot to apply." = "Respring or reboot to apply.";
+"Original resolution restored. Respring or reboot to apply." = "Original resolution restored. Respring or reboot to apply.";
+"Presets" = "Presets";
+"Model or dimensions" = "Model or dimensions";
+"Similar aspect ratio" = "Similar aspect ratio";
+"Other iPhones" = "Other iPhones";
+"iPads" = "iPads";
+"Custom dimensions" = "Custom dimensions";
+"Resolution is out of the safe range (320×480 to 4096×4096)." = "Resolution is out of the safe range (320×480 to 4096×4096).";
+"The resolution override could not be verified after writing." = "The resolution override could not be verified after writing.";
+"No resolution backup is available." = "No resolution backup is available.";
+"Use a passcode theme" = "Use a passcode theme";
+"Passcode Themes" = "Passcode Themes";
+"No saved passcode themes. Create one in Passcode Theme first." = "No saved passcode themes. Create one in Passcode Theme first.";
+
+/* Update notification */
+"Update available: %@" = "Update available: %@";
+"You have %@. Tap to view the release." = "You have %@. Tap to view the release.";
+"Get update" = "Get update";
+"Dismiss" = "Dismiss";
+"Check for updates" = "Check for updates";
+"You’re up to date." = "You’re up to date.";
+"Current version: %@" = "Current version: %@";
+
+/* Solarium / explicit-bool tweaks */
+
+/* Glass specular/shadow toggles + notification idle timer */
+"sec" = "sec";
+"Minimum time the Lock Screen stays idle before it dims/locks. Stored in seconds; set it in seconds below." = "Minimum time the Lock Screen stays idle before it dims/locks. Stored in seconds; set it in seconds below.";
+
+/* Internet Sharing + icon visibility + snapshots/auto-dim */
+"Value" = "Value";
+"Disable app snapshots" = "Disable app snapshots";
+"Stops SpringBoard from taking the App Switcher preview snapshots when you leave an app." = "Stops SpringBoard from taking the App Switcher preview snapshots when you leave an app.";
+"Disable auto-dim" = "Disable auto-dim";
+"Stops the screen from automatically dimming before it locks." = "Stops the screen from automatically dimming before it locks.";
+
+/* Internet sharing detail (mirrored) */
+
+/* Internet sharing detail (GlobalPreferences) */
+
+/* Sandbox token (blobswap) */
+"Paste Token from Clipboard" = "Paste Token from Clipboard";
+"Clear Imported Tokens" = "Clear Imported Tokens";
+"Imported tokens cleared." = "Imported tokens cleared.";
+"Activation Helper" = "Activation Helper";
+"Paste a sandbox token copied from the blobswap hotd0g helper so Samae can run with any Bundle ID without needing the exact profile App ID." = "Paste a sandbox token copied from the blobswap hotd0g helper so Samae can run with any Bundle ID without needing the exact profile App ID.";
+"Active Token Paths" = "Active Token Paths";
+"Sandbox Token (blobswap)" = "Sandbox Token (blobswap)";
+"Clipboard is empty." = "Clipboard is empty.";
+"Token imported and activated." = "Token imported and activated.";
+"Invalid or expired sandbox token." = "Invalid or expired sandbox token.";
+"Sandbox Token" = "Sandbox Token";
+"Run under any Bundle ID with a blobswap token" = "Run under any Bundle ID with a blobswap token";
+
+/* SBDisableProximity + System Actions */
+"Disable proximity sensor" = "Disable proximity sensor";
+"Screen Time" = "Screen Time";
+"Neutralize Screen Time Agent" = "Neutralize Screen Time Agent";
+"Screen Time Agent neutralized." = "Screen Time Agent neutralized.";
+"Restore Screen Time Agent" = "Restore Screen Time Agent";
+"Screen Time Agent restored." = "Screen Time Agent restored.";
+"Replaces ScreenTimeAgent.plist with an empty file. A reboot is required for it to take effect." = "Replaces ScreenTimeAgent.plist with an empty file. A reboot is required for it to take effect.";
+"watchOS Compatibility" = "watchOS Compatibility";
+"Enable watchOS Compatibility" = "Enable watchOS Compatibility";
+"watchOS compatibility keys written." = "watchOS compatibility keys written.";
+"Restore NanoRegistry" = "Restore NanoRegistry";
+"NanoRegistry restored." = "NanoRegistry restored.";
+"Writes the NanoRegistry pairing keys to com.apple.NanoRegistry.plist, creating the file if it is missing. A reboot is required." = "Writes the NanoRegistry pairing keys to com.apple.NanoRegistry.plist, creating the file if it is missing. A reboot is required.";
+"System Actions" = "System Actions";
+"Screen Time & watchOS compatibility" = "Screen Time & watchOS compatibility";
+"The file could not be verified after writing." = "The file could not be verified after writing.";
+
+/* Lock Screen footnote */
+"Lock Screen Footnote" = "Lock Screen Footnote";
+"Set the text shown at the bottom of the Lock Screen (LockScreenFootnote)." = "Set the text shown at the bottom of the Lock Screen (LockScreenFootnote).";
+"Footnote text" = "Footnote text";
+"Leave empty to remove the footnote. Changes take effect after you reboot." = "Leave empty to remove the footnote. Changes take effect after you reboot.";
+
+/* Gestures / Diagnostics / Developer keys */
+"Gestures" = "Gestures";
+"Enable gestures" = "Enable gestures";
+"Writes the GesturesEnabled preference." = "Writes the GesturesEnabled preference.";
+"Wake gesture haptic" = "Wake gesture haptic";
+"Plays a haptic tap when the raise-to-wake gesture fires (CoreMotion)." = "Plays a haptic tap when the raise-to-wake gesture fires (CoreMotion).";
+"App Store debug gesture" = "App Store debug gesture";
+"Enables the hidden debug gesture in the App Store app." = "Enables the hidden debug gesture in the App Store app.";
+"iMessage diagnostics" = "iMessage diagnostics";
+"Enables the iMessage diagnostics logging preference." = "Enables the iMessage diagnostics logging preference.";
+"IDS diagnostics" = "IDS diagnostics";
+"Enables the Identity Services (IDS) diagnostics logging preference." = "Enables the Identity Services (IDS) diagnostics logging preference.";
+"VC diagnostics" = "VC diagnostics";
+"Enables the FaceTime/VideoConference diagnostics logging preference." = "Enables the FaceTime/VideoConference diagnostics logging preference.";
+"Visualize touches" = "Visualize touches";
+"Shows on-screen touch points system-wide (backboardd)." = "Shows on-screen touch points system-wide (backboardd).";
+"Hide Apple logo on launch" = "Hide Apple logo on launch";
+"Hides the Apple logo shown during boot/launch (backboardd)." = "Hides the Apple logo shown during boot/launch (backboardd).";
+
+/* System aperture + RSSI */
+"Always render aperture fill on GPU" = "Always render aperture fill on GPU";
+"Forces the system aperture (Dynamic Island) fill to always render on the GPU." = "Forces the system aperture (Dynamic Island) fill to always render on the GPU.";
+"Never render aperture fill on GPU" = "Never render aperture fill on GPU";
+"Forces the system aperture (Dynamic Island) fill to never render on the GPU." = "Forces the system aperture (Dynamic Island) fill to never render on the GPU.";
+"Show aperture on cloned displays" = "Show aperture on cloned displays";
+"Keeps the system aperture (Dynamic Island) visible when the display is mirrored/cloned." = "Keeps the system aperture (Dynamic Island) visible when the display is mirrored/cloned.";
+"Show signal RSSI" = "Show signal RSSI";
+"Replaces the signal bars with the numeric RSSI (dBm) value in the status bar." = "Replaces the signal bars with the numeric RSSI (dBm) value in the status bar.";
+
+/* SBDisableProximity detail */
+
+/* WebClip removal */
+"Couldn't remove the WebClip. Reboot the device and try the restore again." = "Couldn't remove the WebClip. Reboot the device and try the restore again.";
+
+/* SBDisableProximity tri-state */
+"Controls SBDisableProximity. Starts unset (nothing written) — tap the button to pick true or false, or back to unset to remove it." = "Controls SBDisableProximity. Starts unset (nothing written) — tap the button to pick true or false, or back to unset to remove it.";
+
+/* Cleaner */
+"App Caches" = "App Caches";
+"Free cached data per app" = "Free cached data per app";
+"Logs" = "Logs";
+"Scan Logs" = "Scan Logs";
+"Clean Logs" = "Clean Logs";
+"Clears /var/mobile/Library/Logs (crash, diagnostic and system logs). Safe to remove." = "Clears /var/mobile/Library/Logs (crash, diagnostic and system logs). Safe to remove.";
+"Cleaner" = "Cleaner";
+"Free app caches and logs" = "Free app caches and logs";
+"No app caches found. Tap Scan." = "No app caches found. Tap Scan.";
+"Clean all (%@)" = "Clean all (%@)";
+"%d apps" = "%d apps";
+"Scan" = "Scan";
+"Scanning…" = "Scanning…";
+"Cleaning…" = "Cleaning…";
+"Freed %@." = "Freed %@.";
+
+/* Dialer reset */
+"Reset keys (delete cache)" = "Reset keys (delete cache)";
+"Reset dialer keys?" = "Reset dialer keys?";
+"Reset" = "Reset";
+"Deletes the TelephonyUI-10 cache folder and restarts SpringBoard. iOS rebuilds the stock keys the next time you open the dialer." = "Deletes the TelephonyUI-10 cache folder and restarts SpringBoard. iOS rebuilds the stock keys the next time you open the dialer.";
+
+/* GlobalPreferences wait message + clock icon */
+"Stops the live second hand on the Home Screen Clock app icon." = "Stops the live second hand on the Home Screen Clock app icon.";
+"Saved to GlobalPreferences and verified on disk. Wait 1–2 minutes for the change to settle, then force-restart your device (don’t respring) to apply it." = "Saved to GlobalPreferences and verified on disk. Wait 1–2 minutes for the change to settle, then force-restart your device (don’t respring) to apply it.";
+"Original GlobalPreferences restored and verified on disk. Wait 1–2 minutes, then force-restart your device (don’t respring) to apply it." = "Original GlobalPreferences restored and verified on disk. Wait 1–2 minutes, then force-restart your device (don’t respring) to apply it.";
+
+/* Hide themed icon labels */
+"Hide labels on themed apps" = "Hide labels on themed apps";
+"Removes the name under each themed icon. Applies to icons you theme from now on; re-apply a theme to update existing ones." = "Removes the name under each themed icon. Applies to icons you theme from now on; re-apply a theme to update existing ones.";
+
+/* Cleaner cache kinds */
+"App Data" = "App Data";
+"App Groups" = "App Groups";
+"Extensions" = "Extensions";
+
+/* CarPlay Wallpaper */
+"CarPlay Wallpaper" = "CarPlay Wallpaper";
+"Replace the CarPlay wallpapers" = "Replace the CarPlay wallpapers";
+"Quick Start" = "Quick Start";
+"Pick a photo for a wallpaper slot, then Apply. Your image is rendered into the slot's exact size. Reconnect CarPlay to see it." = "Pick a photo for a wallpaper slot, then Apply. Your image is rendered into the slot's exact size. Reconnect CarPlay to see it.";
+"No CarPlay wallpaper cache was found yet. Connect to CarPlay once so it generates the wallpapers." = "No CarPlay wallpaper cache was found yet. Connect to CarPlay once so it generates the wallpapers.";
+"Wallpaper slots" = "Wallpaper slots";
+"Dark and Light are the two CarPlay appearances. Each slot keeps a backup you can restore." = "Dark and Light are the two CarPlay appearances. Each slot keeps a backup you can restore.";
+"Channel order" = "Channel order";
+"If the applied wallpaper's colors look swapped (red/blue), switch the channel order and apply again." = "If the applied wallpaper's colors look swapped (red/blue), switch the channel order and apply again.";
+"Pick" = "Pick";
+"Applied. Reconnect CarPlay to see the new wallpaper." = "Applied. Reconnect CarPlay to see the new wallpaper.";
+"Restored. Reconnect CarPlay to see the original." = "Restored. Reconnect CarPlay to see the original.";
+"Connect to CarPlay once" = "Connect to CarPlay once";
+"Plug into your car (or wireless CarPlay) so iOS generates the wallpaper cache. Then come back here." = "Plug into your car (or wireless CarPlay) so iOS generates the wallpaper cache. Then come back here.";
+"Pick your images" = "Pick your images";
+"Tap Pick next to the Dark and/or Light slot and choose a photo. It's cropped to fill the slot's exact size." = "Tap Pick next to the Dark and/or Light slot and choose a photo. It's cropped to fill the slot's exact size.";
+"Your photo overwrites that wallpaper's cache file. The original is backed up so you can restore it any time." = "Your photo overwrites that wallpaper's cache file. The original is backed up so you can restore it any time.";
+"Reconnect CarPlay" = "Reconnect CarPlay";
+"Disconnect and reconnect CarPlay (or restart the head unit) to see the new wallpaper." = "Disconnect and reconnect CarPlay (or restart the head unit) to see the new wallpaper.";
+
+/* Appearance labels */
+"Dark" = "Dark";
+"Light" = "Light";
+
+
+/* PosterBoard — remove installed wallpapers */
+"Remove installed wallpapers" = "Remove installed wallpapers";
+"Remove installed wallpapers?" = "Remove installed wallpapers?";
+"Remove" = "Remove";
+"This clears the wallpaper descriptors on the device. Open PosterBoard afterwards and close it from the App Switcher to finish." = "This clears the wallpaper descriptors on the device. Open PosterBoard afterwards and close it from the App Switcher to finish.";
+"Removed installed wallpapers. Open PosterBoard, then close it from the App Switcher to finish." = "Removed installed wallpapers. Open PosterBoard, then close it from the App Switcher to finish.";
+"Deletes every wallpaper descriptor this app wrote to PosterBoard. Use this to clear duplicates from applying a pack more than once." = "Deletes every wallpaper descriptor this app wrote to PosterBoard. Use this to clear duplicates from applying a pack more than once.";
